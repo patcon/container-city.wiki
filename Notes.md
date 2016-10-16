@@ -19,5 +19,32 @@
   * spec plate: plate welded to outside of doors (how to read?)
   * container code
   * Calling company to ask
-* ways to get space
-  * 
+* ways to get space:
+  * story: doing home renovations or more general construction nearby, and need place to store units
+  * cold call: malls, vacant lots
+    * might need to go through several layers of people
+    * get details on timeline
+  * be clear about how many containers will be on-site
+  * can get free space
+    * developers might be more likely to forgo fees if they are under impression that you are doing nearby work that will improve property value -- home renovations might resonate with them (maybe keep it small so they don't ask too many details on construction, and so they don't assume huge budget)
+  * warehouses with lots of businesses already storing containers in lot
+      * tenants often get a parking space allocation, so approach them about storage
+* have a cover story for construction
+* lay paranoid ground-rules to minimize attention
+  * constitution?
+  * "we will not cross this line over which we are in clear sight from road traffic"
+  * risk mitigation
+  * "boundaries on hours  of construction and noise"
+  * consider layout of containers to hide outdoor work being done (maybe try to box in)
+  * pay careful attention to minimizing view from residential, as people are really attentive about what happens around their homes
+  * only one complaint will get heat that will potentially upset your life and cost hundreds in moving fees
+* costs
+  * rental of 20-foot unit as cheap as $100/month, delivery included
+  * $150 for each move (within city limits?)
+  * great arrangement for experimentation, as it is literally no loss if you're discovered and need to pack up -- just clear out your stuff, call the rental company, and get them to take it away: experiment over
+* rental vs buying
+  * rental is a cheap way to pilot how to navigate bureaucracy, zoning, personalities and space-seeking
+  * con = can't cut holes in shell
+  * pro = very accessible to anyone
+  * rental: best approach is to build pull-out porch with maximum light area: door and large window
+  * figuring out methods for rental mean you are figuring out practices that others can easily use without high up-front costs
