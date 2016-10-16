@@ -48,3 +48,5 @@
   * pro = very accessible to anyone
   * rental: best approach is to build pull-out porch with maximum light area: door and large window
   * figuring out methods for rental mean you are figuring out practices that others can easily use without high up-front costs
+* construction
+  * link resources on insulating, creating water/vapour/air barriers (youtube videos on finishing basements are great)
