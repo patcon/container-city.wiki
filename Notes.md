@@ -42,6 +42,7 @@
   * rental of 20-foot unit as cheap as $100/month, delivery included
   * $150 for each move (within city limits?)
   * great arrangement for experimentation, as it is literally no loss if you're discovered and need to pack up -- just clear out your stuff, call the rental company, and get them to take it away: experiment over
+* when renting, say that you're storing plants, as that's the easiest way to request a least-toxic container without raising flags
 * rental vs buying
   * rental is a cheap way to pilot how to navigate bureaucracy, zoning, personalities and space-seeking
   * con = can't cut holes in shell
