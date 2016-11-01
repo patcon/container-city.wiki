@@ -51,3 +51,13 @@
   * figuring out methods for rental mean you are figuring out practices that others can easily use without high up-front costs
 * construction
   * link resources on insulating, creating water/vapour/air barriers (youtube videos on finishing basements are great)
+* lighting
+  * particularly important in a rental unit where you can't cut more windows
+  * slide-out porch, built and supported by open doors, will offer some window-able surface (8'x8' for end, and 4'x8' for top sunroof
+  * another option, particularly for highcube containers with 9.5' ceilings, is to add an "artificial skylight". This is a domed enclosure with a natural-seeming light source within it.
+  * easy option for fake windows is "electroluminescent" (EL) panels/sheets behind curtains
+    * EL panels use have a spectrum similar to that of natural light
+    * apparently have a range between -10 to 80 oC (not sure if they will break outside this range), so be aware that you might need continual heat.
+    * can't be exposed to direct sunlight, but shouldn't be an issue in container.
+      * Glass blocks UV, so put behind that if you want to be safe.
+    * Can buy from [Ellumiglow](http://www.ellumiglow.com/electroluminescence/el-panels) (premium site, but nicer to browse)
