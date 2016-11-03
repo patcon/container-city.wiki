@@ -61,3 +61,5 @@
     * can't be exposed to direct sunlight, but shouldn't be an issue in container.
       * Glass blocks UV, so put behind that if you want to be safe.
     * Can buy from [Ellumiglow](http://www.ellumiglow.com/electroluminescence/el-panels) (premium site, but nicer to browse)
+* delivery
+  * "doors to tail"
