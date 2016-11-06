@@ -3,10 +3,17 @@
     * 
 * Dimensions: 20-foot, 40-foot, with 8-foot ceilings. high-cube = 10ft
 * Possible hazards
-  * pesticide flooring
+  * pesticide flooring <sup>[\[1\]](http://www.tincancabin.com/2010/09/the-floor-dilemma/)</sup>
     * new containers can be requested without
     * used containers often have it
-    * lots of different chemicals: Meganium, _____, ______
+    * lots of different chemicals:
+
+      | chemical name | notes | active ingredient | vapor pressure <sub>(mmHg @ 20°C)</sub> |
+      |---------------|-------|-------------------|--------------------------------|
+      | Meganium 2000 ST | | Chlorfenapyr | .0000001 |
+      | Basileum SI-84 | | Phoxim | 2.63 |
+      | Radaleum FHP-60 | | theta-Cypermethrin | 0.0013 |
+      | Tailileum 400 | | Imidacloprid | .0000001 |
     * concerns are both contact and vapour pressure, which dictates how much off-gassing happens
     * lower vapour pressure is better
     * can choose to re-floor, and should do with marine grade plywood, which is more expensive. it has thinner layers of wood pressed together between sealant, so prevents rot better
