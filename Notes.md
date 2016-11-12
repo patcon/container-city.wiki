@@ -71,6 +71,8 @@
 * delivery / transportation
   * couple options
     * let a rental company manage it
-    * haul with heavy-duty pickup and [20-foot chassis](http://www.chassisking.com/products/20-foot-container-chassis/20-foot-tag-pull-chassis/) with forklift
+    * haul with heavy-duty pickup and
+      * [20-foot flat bed chassis](http://www.chassisking.com/products/20-foot-container-chassis/20-foot-tag-pull-chassis/) with forklift
+      * 20-foot tilt chassis
     * Van and [Wing Lift](http://www.winglift.com/en/) (waiting on price quote)
   * "doors to tail"
