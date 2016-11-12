@@ -68,5 +68,9 @@
     * can't be exposed to direct sunlight, but shouldn't be an issue in container.
       * Glass blocks UV, so put behind that if you want to be safe.
     * Can buy from [Ellumiglow](http://www.ellumiglow.com/electroluminescence/el-panels) (premium site, but nicer to browse)
-* delivery
+* delivery / transportation
+  * couple options
+    * let a rental company manage it
+    * haul with heavy-duty pickup and [20-foot chassis](http://www.chassisking.com/products/20-foot-container-chassis/20-foot-tag-pull-chassis/) with forklift
+    * Van and [Wing Lift](http://www.winglift.com/en/) (waiting on price quote)
   * "doors to tail"
