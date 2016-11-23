@@ -29,6 +29,7 @@
 * ways to get space:
   * story: doing home renovations or more general construction nearby, and need place to store units
   * cold call: malls, vacant lots
+    * find any phone number on the lots (fencing, trucks, etc) and work backwards to property owner.
     * might need to go through several layers of people
     * get details on timeline
   * be clear about how many containers will be on-site
