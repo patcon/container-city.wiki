@@ -35,8 +35,14 @@
   * be clear about how many containers will be on-site
   * can get free space
     * developers might be more likely to forgo fees if they are under impression that you are doing nearby work that will improve property value -- home renovations might resonate with them (maybe keep it small so they don't ask too many details on construction, and so they don't assume huge budget)
+    * Significant downside of free space is that there is very little mental obligation that property owner will have to you. For example, in one instance a property owner needed to do surveys and sampling in preparation for spring construction, so they asked us to move the containers for a few days. This was a significant cost to us. Had we been paying a token amount for the space, we could have more empowered to say "Moving will cost us more than we're paying to rent. Are there alternative options here?". We recommend paying a token amount if possible.
   * warehouses with lots of businesses already storing containers in lot
       * tenants often get a parking space allocation, so approach them about storage
+  * guerilla tactics
+    * you can often find properties that have been fenced in and unused for over 5 years (Google Streetview has a "history" function which can be useful for investigating)
+    * we have heard stories of containers just being abandoned on properties, and property owners will just avoid dealing with them, and leave them until later
+    * if a property management company or owner finds an abandoned container on the lot, the first thing they'll likely try to do is look for identifiers and contact information on the unit. You'll want to obfuscate identifiers and plates that might lead to anyone other than yourself. (Same the plate for later, to weld back on when selling.) Using a stencil, spraypaint your own phone number onto the unit, so that any contact will go through you. When your container is discovered on the property, you can then play the role of the renter, and kick the can down the road as you find a new space.
+    * Also, keep in mind that if the property management company is large, this might be a task thrown to someone who already has a lot of other things to do -- it might be very low priority, and they'll want to "pass the buck" to a third-party rather than make arrangement themselves.
 * have a cover story for construction
 * lay paranoid ground-rules to minimize attention
   * constitution?
