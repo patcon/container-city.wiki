@@ -81,7 +81,7 @@
     * haul with heavy-duty pickup and
       * [20-foot flat bed chassis](http://www.chassisking.com/products/20-foot-container-chassis/20-foot-tag-pull-chassis/) with forklift
       * 20-foot tilt chassis
-    * Van and [Wing Lift](http://www.winglift.com/en/) (waiting on price quote)
+    * Van and [Wing Lift](http://www.winglift.com/en/) ([expensive: 40-50K USD](https://gist.github.com/patcon/03ffb38c4b80fa599fc864da48eda6a1))
     * Van and [container casters](https://www.tandemloc.com/toc-container-casters-towbars.asp) with hydraulic jack (these could be fabricated)
   * mount it on a "permanent" chassis (boxouse did [this](http://www.boxouse.com/blog/2016/11/21/wheels/))
   * "doors to tail"
